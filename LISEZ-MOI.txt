@@ -1,0 +1,1 @@
+VERSION ULTIME — Tous les fichiers et toutes les images sont directement à la racine. Sur GitHub, remplace les anciens fichiers par ceux de ce dossier puis fais Ctrl+F5 après 1 à 3 minutes.
